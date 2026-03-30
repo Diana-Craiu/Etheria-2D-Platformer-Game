@@ -7,7 +7,7 @@ A game loop is implemented to handle updates and rendering, ensuring smooth anim
 ## Technologies
 - Java
 - Object-Oriented Programming (OOP)
-- JDBC
+- JDBC (Java Database Connectivity)
 - SQLite
 
 ## Features
