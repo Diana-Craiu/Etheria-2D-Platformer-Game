@@ -1,0 +1,1 @@
+Etheria is a 2D platformer game developed in Java, where the player navigates through levels, collects items, and avoids obstacles. The game includes core mechanics such as movement, collision detection, enemies, and a scoring system stored in a database.
